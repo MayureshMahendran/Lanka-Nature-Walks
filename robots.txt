@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://lankanaturewalks.com/sitemap.xml
